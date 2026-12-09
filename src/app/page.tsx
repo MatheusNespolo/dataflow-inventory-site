@@ -5,6 +5,7 @@ import Highlights from "@/components/Highlights";
 import Manifesto from "@/components/Manifesto";
 import Nav from "@/components/Nav";
 import Numbers from "@/components/Numbers";
+import Results from "@/components/Results";
 import SceneLoader from "@/components/SceneLoader";
 import ScrollDirector from "@/components/ScrollDirector";
 import Story from "@/components/Story";
@@ -29,6 +30,7 @@ export default function Home() {
         <Architecture />
         <FsmMarquee />
         <Highlights />
+        <Results />
         <Cta />
       </main>
       <Footer />

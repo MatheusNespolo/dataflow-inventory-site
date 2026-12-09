@@ -77,6 +77,9 @@ export default function Architecture() {
             ))}
           </ol>
         </div>
+        <p className="mt-16 max-w-3xl font-mono text-sm leading-relaxed text-mute">
+          <span className="text-violet-hi">Persistência:</span> o PC industrial Beckhoff CX9240 assina dataflow/estoque e dataflow/eventos no broker e grava o histórico em SQLite (TwinCAT 3, TF6701 + TF6420).
+        </p>
       </div>
     </section>
   );
