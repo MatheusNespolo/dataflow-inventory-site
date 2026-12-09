@@ -6,7 +6,7 @@ import { useRef } from "react";
 import { resultados } from "@/lib/content";
 
 const fmt = (n: number, casas: number) => n.toLocaleString("pt-BR", { minimumFractionDigits: casas, maximumFractionDigits: casas });
-const ESCALA_S = 12.5; // prazo de supervisão do marco M2: referência visual das barras
+const ESCALA_S = 12; // escala fixa das barras, em segundos
 
 export default function Results() {
   const raiz = useRef<HTMLElement>(null);
@@ -71,8 +71,8 @@ export default function Results() {
         </ul>
 
         <div data-tempos className="mt-16 rounded-3xl border border-line bg-ink-2 p-8 sm:p-10">
-          <p className="font-display text-lg font-semibold tracking-wide uppercase">Tempo do pedido até a roda</p>
-          <p className="mt-1 text-sm text-mute">Média ± desvio padrão de 10 ciclos por esteira, na validação final. A escala vai até o prazo de supervisão de 12,5 s.</p>
+          <h3 className="font-display text-lg font-semibold tracking-wide uppercase">Tempo do pedido até a roda</h3>
+          <p className="mt-1 text-sm text-mute">Média ± desvio padrão de 10 ciclos por esteira, na validação final; a diferença vem principalmente da distância de cada esteira até a saída.</p>
           <ul className="mt-8 space-y-5">
             {resultados.tempos.map((t) => (
               <li key={t.esteira} className="grid grid-cols-[2.5rem_1fr] items-center gap-4 sm:grid-cols-[2.5rem_1fr_9rem]">

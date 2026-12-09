@@ -120,7 +120,7 @@ export const resultados = {
   banca: "08/12/2026",
   integracao: "Integração total com o Beckhoff CX9240 aprovada sem falhas em 19/11/2026: do clique no navegador ao registro no historiador SQLite.",
   cartoes: [
-    { valor: 200, sufixo: "", rotulo: "ciclos", detalhe: "validação final, entre 19/11 e 08/12, já com as guias nas esteiras" },
+    { valor: 200, sufixo: "", rotulo: "ciclos", detalhe: "validação final do sistema integrado, entre 19/11 e 08/12" },
     { valor: 87, sufixo: "%", rotulo: "entregas confirmadas", detalhe: "pelo sensor; nenhuma peça debitada sem confirmação física" },
     { valor: 30, sufixo: "", rotulo: "entregas sem falha", detalhe: "na montagem final, de 4,1 a 6,0 s até a junção" },
     { valor: 73.3, sufixo: "%", rotulo: "acerto da roda", detalhe: "no reteste de 45 ciclos; a roda é realinhada a cada volta" },
