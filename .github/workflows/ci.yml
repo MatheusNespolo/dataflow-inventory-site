@@ -1,0 +1,31 @@
+# Lint e build em cada PR. A publicação (deploy.yml) repete os dois no push da main.
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - name: Build estático (igual ao da publicação)
+        run: npm run build
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}
