@@ -66,6 +66,10 @@ Os números e textos de `src/lib/content.ts` vêm do repositório oficial. Se o 
 
 O workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) roda lint e build a cada push na `main` e publica `out/` no GitHub Pages, com `BASE_PATH` igual ao nome do repositório.
 
+## Verificação automática (CI)
+
+Cada pull request roda [`ci.yml`](.github/workflows/ci.yml): lint e build, iguais aos da publicação. A `main` só recebe mudança por PR com o CI verde.
+
 ## Equipe
 
 Henrique Moni de Souza, Matheus Nespolo Silva, Murilo Tolardo da Silva e Vitor Marcolongo Silva.
